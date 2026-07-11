@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Phishing | Digital Defender</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-shield-halved"></i>
+        Digital Defender
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+        <a href="artikel.html">Artikel</a>
+        <a href="tips.html">Tips</a>
+        <a href="phishing.html" class="active">Simulasi</a>
+        <a href="kuis.html">Kuis</a>
+        <a href="about.html">About</a>
+
+    </nav>
+
+</header>
+
+<section class="about-home">
+
+<h2>Simulasi Phishing</h2>
+
+<p>
+Perhatikan contoh email berikut.
+Menurut Anda, apakah email tersebut aman atau merupakan phishing?
+</p>
+
+</section>
+
+<section class="menu">
+
+<div class="card">
+
+<h3>📧 Contoh Email</h3>
+
+<hr><br>
+
+<p><strong>Dari :</strong> support-banknasional@gmail.com</p>
+
+<p><strong>Subjek :</strong> Akun Anda Akan Diblokir!</p>
+
+<br>
+
+<p>
+
+Yth. Nasabah,
+
+Kami mendeteksi aktivitas mencurigakan pada rekening Anda.
+
+Silakan login melalui link berikut agar akun tidak diblokir.
+
+</p>
+
+<br>
+
+<p style="color:red;font-weight:bold;">
+
+www.bank-nasional-verifikasi123.com
+
+</p>
+
+<br>
+
+<div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;">
+
+<button class="btn" onclick="cekJawaban(false)">
+✅ Aman
+</button>
+
+<button class="btn" onclick="cekJawaban(true)">
+❌ Phishing
+</button>
+
+</div>
+
+<br>
+
+<div id="hasil"></div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Digital Defender</h3>
+
+<p>Website Edukasi Keamanan Digital</p>
+
+<p>©2026 Universitas Bahaudin Mudhary Madura</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
